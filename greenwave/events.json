@@ -1,0 +1,34 @@
+{
+  "events": [
+    {
+      "id": "winter26",
+      "start": "2026-12-03T00:00:00Z",
+      "end": "2026-12-17T00:00:00Z",
+      "enabled": true,
+      "title": {
+        "en": "Snow Rush",
+        "ru": "Снежный час пик",
+        "es": "Hora punta nevada",
+        "pt": "Rush na neve",
+        "de": "Schnee-Rushhour",
+        "fr": "Heure de pointe enneigée",
+        "ja": "スノーラッシュ",
+        "zh-Hans": "冰雪高峰",
+        "th": "ชั่วโมงเร่งด่วนหน้าหนาว",
+        "vi": "Giờ cao điểm mùa tuyết"
+      },
+      "subtitle": {
+        "en": "Slippery roads, ❄️ for every run",
+        "ru": "Скользкие дороги, ❄️ за каждый заезд",
+        "es": "Carreteras resbaladizas, ❄️ por cada partida",
+        "pt": "Pistas escorregadias, ❄️ a cada partida",
+        "de": "Glatte Straßen, ❄️ für jede Runde",
+        "fr": "Routes glissantes, des ❄️ à chaque partie",
+        "ja": "滑る道、毎回のプレイで❄️",
+        "zh-Hans": "湿滑路面，每局都得❄️",
+        "th": "ถนนลื่น ได้ ❄️ ทุกรอบ",
+        "vi": "Đường trơn, mỗi lượt đều có ❄️"
+      }
+    }
+  ]
+}
