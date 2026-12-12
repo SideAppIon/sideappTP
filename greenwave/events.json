@@ -29,6 +29,36 @@
         "th": "ถนนลื่น ได้ ❄️ ทุกรอบ",
         "vi": "Đường trơn, mỗi lượt đều có ❄️"
       }
+    },
+    {
+      "id": "newyear27",
+      "start": "2026-12-17T00:00:00Z",
+      "end": "2027-01-01T00:00:00Z",
+      "enabled": true,
+      "title": {
+        "en": "New Year Rush",
+        "ru": "Новогодний час пик",
+        "es": "Hora punta de Año Nuevo",
+        "pt": "Rush de Ano-Novo",
+        "de": "Neujahrs-Rushhour",
+        "fr": "Le rush du Nouvel An",
+        "ja": "ニューイヤーラッシュ",
+        "zh-Hans": "新年高峰",
+        "th": "ชั่วโมงเร่งด่วนปีใหม่",
+        "vi": "Giờ cao điểm năm mới"
+      },
+      "subtitle": {
+        "en": "Guide the sleigh and decorate the tree",
+        "ru": "Проведите сани и нарядите ёлку",
+        "es": "Guía el trineo y decora el árbol",
+        "pt": "Guie o trenó e enfeite a árvore",
+        "de": "Lotse den Schlitten und schmücke den Baum",
+        "fr": "Guidez le traîneau et décorez le sapin",
+        "ja": "そりを導いてツリーを飾ろう",
+        "zh-Hans": "为雪橇引路，装点新年树",
+        "th": "นำทางเลื่อนและตกแต่งต้นไม้",
+        "vi": "Dẫn đường xe tuyết và trang trí cây thông"
+      }
     }
   ]
 }
