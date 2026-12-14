@@ -1,0 +1,13 @@
+{
+  "_doc": "Remote switches read by the apps at every launch (docs/FLAGS.md). Keys: premium_enabled, rewarded_ads, streak_repair_ads, translation_on_correct, answer_streaks, build_live_check, varied_feedback, ...",
+  "all": {},
+  "ios": {
+    "rewarded_ads": true,
+    "streak_repair_ads": true
+  },
+  "android": {
+    "premium_enabled": false,
+    "rewarded_ads": true,
+    "streak_repair_ads": true
+  }
+}
