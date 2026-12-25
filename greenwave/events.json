@@ -59,6 +59,36 @@
         "th": "นำทางเลื่อนและตกแต่งต้นไม้",
         "vi": "Dẫn đường xe tuyết và trang trí cây thông"
       }
+    },
+    {
+      "id": "ice27",
+      "start": "2027-01-01T00:00:00Z",
+      "end": "2027-01-18T00:00:00Z",
+      "enabled": true,
+      "title": {
+        "en": "Ice City",
+        "ru": "Ледяной город",
+        "es": "Ciudad de Hielo",
+        "pt": "Cidade de Gelo",
+        "de": "Eisstadt",
+        "fr": "Ville de Glace",
+        "ja": "氷の都市",
+        "zh-Hans": "冰雪之城",
+        "th": "เมืองน้ำแข็ง",
+        "vi": "Thành phố Băng"
+      },
+      "subtitle": {
+        "en": "Deliver the ice and build a palace",
+        "ru": "Довезите лёд и постройте дворец",
+        "es": "Entrega el hielo y construye un palacio",
+        "pt": "Entregue o gelo e construa um palácio",
+        "de": "Liefere das Eis und baue einen Palast",
+        "fr": "Livrez la glace et bâtissez un palais",
+        "ja": "氷を届けて宮殿を建てよう",
+        "zh-Hans": "运送冰块，建造宫殿",
+        "th": "ส่งน้ำแข็งแล้วสร้างวัง",
+        "vi": "Giao băng và xây cung điện"
+      }
     }
   ]
 }
